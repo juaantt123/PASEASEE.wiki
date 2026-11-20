@@ -4,7 +4,7 @@
 
 Subsonic Festival es una aplicación web para gestionar las funciones principales de un festival: cuentas, entradas, programación artística, espacios, merchandising y estadísticas. La solución parte de los contratos OpenAPI de la práctica y organiza la lógica del servidor en servicios independientes.
 
-Esta documentación describe la arquitectura que aparece en el proyecto `ASEE_proyecto.zip`, las tecnologías utilizadas y las razones prácticas de su elección.
+Esta documentación describe la arquitectura que aparece en el proyecto `ASEE_proyecto`, las tecnologías utilizadas y las razones prácticas de su elección.
 
 ## 2. Arquitectura general
 
